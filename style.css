@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    color: #000000;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 40px;
+}
+
+.header-nav {
+    display: flex;
+    gap: 75px;
+}
+
+.header-link {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.header-link:hover {
+    color: #0b6434;
+}
+
+.header-actions {
+    display: flex;
+    gap: 14px;
+}
+
