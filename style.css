@@ -246,3 +246,37 @@ header {
     right: -20px;
     top: -20px;
 }
+
+.products {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.products-block {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+}
+
+.product {
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    border: 1px solid #0b6434;
+    padding: 31px 0px;
+}
+
+.product-text {
+    font-size: 24px;
+}
+
+.product-button {
+    color: #ffffff;
+    background-color: #0b6434;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
