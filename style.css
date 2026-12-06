@@ -280,3 +280,30 @@ header {
     padding: 10px 20px;
     border-radius: 5px;
 }
+
+footer {
+    background-color: #c6ead7;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 0px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-title {
+    font-weight: 500;
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+.footer-link {
+    font-weight: 400;
+    font-size: 24px;
+}
