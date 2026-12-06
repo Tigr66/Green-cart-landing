@@ -24,7 +24,11 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+.container {
     padding: 0px 40px;
+    margin: 0 auto;
 }
 
 .header-nav {
@@ -46,3 +50,34 @@ header {
     gap: 14px;
 }
 
+.main {
+    background-color: #0b6434;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-block {
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.hero-title {
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: 4%;
+}
+
+.hero-text {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 10px 0px 34px;
+}
+
+.hero-button {
+    background-color: #ffffff;
+    text-transform: uppercase;
+    color: #0b6434;
+    padding: 12px 15.5px;
+    border-radius: 5px;
+}
